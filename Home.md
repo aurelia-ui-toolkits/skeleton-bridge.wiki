@@ -14,7 +14,7 @@
 
 - **[Aurelia bridge / interface to KendoUI controls](http://aurelia-ui-toolkits.github.io/demo-kendo/#/samples/grid/basic-use)** was developed using this [Aurelia Skeleton bridge](https://github.com/aurelia-ui-toolkits/skeleton-bridge) as a "startup template".
 
-- Aurelia Bootstrap bridge and Aurelia Materialize bridge are at the initial phase of development, using the same "startup template".
+- [Aurelia Bootstrap bridge](https://github.com/aurelia-ui-toolkits/aurelia-bootstrap-bridge) and [Aurelia Materialize bridge](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge) are at the initial phase of development, using the same "startup template".
 
 ***
 
