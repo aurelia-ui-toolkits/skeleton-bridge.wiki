@@ -34,7 +34,7 @@ These should be implemented as a built-in part of the skeleton bridge to avoid n
 Image 2 
 </p>
 
-The online help system is a reference to the content of **[this folder]*https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/tree/master/sample/src/help)** used in **[KendoUI bridge](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin)**
+The online help system is a reference to the content of **[this folder](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/tree/master/sample/src/help)** used in **[KendoUI bridge](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin)**
 
 In this task we need to remove the dependency of the **[doc.js class](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/blob/master/sample/src/help/doc.js)** on **[KendoUI panelbar](http://demos.telerik.com/kendo-ui/panelbar/index)** - by replacing it with the accordeon discussed in "catalog application" basic user interface, above.
 ***
