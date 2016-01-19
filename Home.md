@@ -12,10 +12,17 @@
 
 ### Examples of existing bridges
 
-This [Aurelia Skeleton bridge](https://github.com/aurelia-ui-toolkits/skeleton-bridge) was used to develop the **[Aurelia bridge / interface to KendoUI controls](http://aurelia-ui-toolkits.github.io/demo-kendo/#/samples/grid/basic-use)**
+- **[Aurelia bridge / interface to KendoUI controls](http://aurelia-ui-toolkits.github.io/demo-kendo/#/samples/grid/basic-use)** was developed using this [Aurelia Skeleton bridge](https://github.com/aurelia-ui-toolkits/skeleton-bridge) as a "startup template".
+
+- Aurelia Bootstrap bridge and Aurelia Materialize bridge are at the initial phase of development, using the same "startup template".
 
 ***
 
 ### Articles of interest
 
-##### [Informal definition of the structure and development process](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Informal-definition-of-the-bridge-structure-and-development-process)
+- ##### [Informal definition of the structure and development process](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Informal-definition-of-the-bridge-structure-and-development-process)
+
+- ##### [Tutorial: Aurelia Skeleton Bridge customization areas](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Tutorial:-Aurelia-Skeleton-Bridge-customization-areas)
+
+- ##### [Tutorial: Aurelia Bootstrap Bridge from start to end](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Tutorial:--Aurelia-Bootstrap-Bridge-from-start-to-end)
+
