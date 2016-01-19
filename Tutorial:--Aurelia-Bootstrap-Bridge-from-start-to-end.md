@@ -1,3 +1,3 @@
-
+Unlike the [KendoUI bridge developers tutorials](http://aurelia-ui-toolkits.github.io/demo-kendo/#/help/docs/bridge_developers_tutorials/1._introduction) this article is focused on the functionality and use of the [Aurelia Skeleton bridge](https://github.com/aurelia-ui-toolkits/skeleton-bridge) as a startup project for the creation of [Aurelia Bootstrap bridge](https://github.com/aurelia-ui-toolkits/aurelia-bootstrap-bridge)  
 
 ... being written
