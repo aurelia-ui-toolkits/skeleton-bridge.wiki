@@ -22,6 +22,7 @@
 
 - ##### [Informal definition of the structure and development process](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Informal-definition-of-the-bridge-structure-and-development-process)
 
+- ##### [All you need to know about plugin builder](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/All-you-need-to-know-about-plugin-builder)
 - ##### [Tutorial: Aurelia Skeleton Bridge customization areas](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Tutorial:-Aurelia-Skeleton-Bridge-customization-areas)
 
 - ##### [Tutorial: Aurelia Bootstrap Bridge from start to end](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Tutorial:--Aurelia-Bootstrap-Bridge-from-start-to-end)
