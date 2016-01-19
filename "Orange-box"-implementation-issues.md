@@ -42,3 +42,5 @@ In this task we need to remove the dependency of the **[doc.js class](https://gi
 ### 3. Utilize [plugin builder](https://github.com/aurelia-ui-toolkits/plugin-builder)
 
 At the moment, KendoUI bridge and Materialize bridges use the plugin builder as shown **[here](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/blob/master/src/index.js)** - in the form that is not sufficiently "general" to be a part of this skeleton bridge component.
+
+I am also not aware of Jeroen's specific plans for the "real implementation" of the plugin builder, its configurability and interaction with the wrappers - leaving the this part of the article to Jeroen
