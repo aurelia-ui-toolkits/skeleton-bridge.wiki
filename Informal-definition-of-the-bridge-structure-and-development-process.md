@@ -34,7 +34,7 @@ until not finished repeat
 
 * * *
 
-The **skeleton bridge** (subject of this article) is defined by the image 2 below
+#### skeleton bridge (subject of this article) is defined by the image 2 below
 
 <p align=center>
   <img src="https://cloud.githubusercontent.com/assets/2712405/12366896/22bfccfc-bbac-11e5-9330-ba0dbd25caef.png"></img>
