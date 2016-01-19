@@ -18,4 +18,4 @@ This [Aurelia Skeleton bridge](https://github.com/aurelia-ui-toolkits/skeleton-b
 
 ### Articles of interest
 
-**[Informal definition of the structure and development process]()**
+##### [Informal definition of the structure and development process](https://github.com/aurelia-ui-toolkits/skeleton-bridge/wiki/Informal-definition-of-the-bridge-structure-and-development-process)
