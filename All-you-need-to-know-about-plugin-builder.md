@@ -1,0 +1,1 @@
+This article explains the design, structure and use of the [Aurelia plugin builder component](https://github.com/aurelia-ui-toolkits/plugin-builder)
